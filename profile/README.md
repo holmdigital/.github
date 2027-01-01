@@ -12,7 +12,7 @@ We are a professional team dedicated to web accessibility and regulatory complia
 
 <!-- npm-downloads:start -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/holmdigital/.github/main/profile/assets/downloads.svg?v=2027-01-01" width="100%" alt="39,700 downloads on npm across all three a11y-hd packages since December 2025: engine 17,791, standards 12,597 and components 9,312. Updated 2027-01-01.">
+  <img src="https://raw.githubusercontent.com/holmdigital/.github/main/profile/assets/downloads.svg?v=2027-01-01" width="100%" alt="39,746 downloads on npm across all three a11y-hd packages since December 2025: engine 17,815, standards 12,608 and components 9,323. Updated 2027-01-01.">
 </p>
 <!-- npm-downloads:end -->
 
